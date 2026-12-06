@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=%D0%98%D0%B2%D0%B0%D0%BD%20%D0%9A%D0%B0%D1%80%D0%B0%D0%B2%D0%B0%D1%88%D0%BA%D0%B8%D0%BD&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=QA%20Engineer%20%C2%B7%20Manual%20%26%20Automation&descSize=18&descAlignY=58" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header" width="100%" alt="header"/>
+
+<h1>Иван Каравашкин</h1>
+<h3>🔍 QA Engineer · Manual &amp; Automation (Java)</h3>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=2EA043&center=true&vCenter=true&width=620&lines=assertThat(bug).isFound();;Java+%E2%80%A2+Selenide+%E2%80%A2+REST+Assured+%E2%80%A2+Playwright;CI+green+%E2%9C%85+%E2%80%94+%D0%BE%D1%82%D1%87%D1%91%D1%82+%D0%B2+Allure" alt="Typing SVG" /></a>
 
